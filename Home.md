@@ -10,4 +10,10 @@ George:
 
 3. As a player I want to see the value and suit of my card so I can know what moves are legal
 
-4. As a player I want a deck of cards so that I have a place to draw from
+4. As a player I want a deck of cards so that I have a place to draw from'
+
+Mihai:
+
+1. As a player, I want to be able to make only legal moves so that I can play the game.
+
+2. As a player, I want to be able to select a card so I can advance in the 
