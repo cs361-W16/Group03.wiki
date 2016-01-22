@@ -24,6 +24,10 @@ Christian:
 
 1. As a player, I want to have 4 separate stacks of cards that each start empty so I can move cards from the deck onto each stack.
 
+2. As a player, I want to be able to remove cards (of the same suit and lower value) so that I can win the game.
+
+3. As a player, I want to play 4 new cards (one card on each stack) from the deck if I don't have any legal moves.
+
 Pranav:
 
 1. As a player, I want to be able to start playing so that I could try to win.
