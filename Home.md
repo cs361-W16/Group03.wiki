@@ -17,3 +17,7 @@ Mihai:
 1. As a player, I want to be able to make only legal moves so that I can play the game.
 
 2. As a player, I want to be able to select a card so I can advance in the game.
+
+Pranav:
+
+1. As a player, I want to be able to start playing so that I could try to win.
