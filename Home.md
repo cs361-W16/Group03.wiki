@@ -18,6 +18,8 @@ Mihai:
 
 2. As a player, I want to be able to select a card so I can advance in the game.
 
+3. As a player, I want to be able to move a card so that I can fill an empty spot.
+
 Christian:
 
 1. As a player, I want to have 4 separate stacks of cards that each start empty so I can move cards from the deck onto each stack.
