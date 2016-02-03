@@ -1,33 +1,15 @@
 Welcome to the Group03 wiki!
 
-User Stories
+This repo holds the code for our Aces Up Game project.
 
-George:
+Here are the rules for Aces Up:
 
-1. As a player I want playing cards so that I can play Aces Up
+Note: Aces are high.
 
-2. As a player I want cards to be dealt so that I can get a hand
-
-3. As a player I want to see the value and suit of my card so I can know what moves are legal
-
-4. As a player I want a deck of cards so that I have a place to draw from'
-
-Mihai:
-
-1. As a player, I want to be able to make only legal moves so that I can play the game.
-
-2. As a player, I want to be able to select a card so I can advance in the game.
-
-3. As a player, I want to be able to move a card so that I can fill an empty spot.
-
-Christian:
-
-1. As a player, I want to have 4 separate stacks of cards that each start empty so I can move cards from the deck onto each stack.
-
-2. As a player, I want to be able to remove cards (of the same suit and lower value) so that I can win the game.
-
-3. As a player, I want to play 4 new cards (one card on each stack) from the deck if I don't have any legal moves.
-
-Pranav:
-
-1. As a player, I want to be able to start playing so that I could try to win.
+* Deal four cards in a row face up.
+* If there are two or more cards of the same suit, discard all but the highest-ranked card of that suit.
+* Repeat step 2 until there are no more pairs of cards with the same suit.
+* Whenever there are any empty spaces, you may choose the top card of another pile to be put into the empty space. After you do this, go to Step 2.
+* When there are no more cards to move or remove, deal out the next four cards from the deck face-up onto each pile.
+* Repeat Step 2, using only the visible (top) cards on each of the four piles.
+* When the last four cards have been dealt out and any moves made, the game is over. The fewer cards left in the tableau, the better. To win is to have only the four aces left.
